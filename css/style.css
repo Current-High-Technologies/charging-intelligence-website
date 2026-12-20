@@ -1373,6 +1373,84 @@ dialog.gallery-dialog::backdrop {
 }
 
 /* ==========================================================================
+   TÜBİTAK BİGG & Mükemmeliyet Mührü Compliance Strip (Madde 6.1)
+   ========================================================================== */
+
+.tubitak-compliance-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  padding: 24px 28px;
+  margin-bottom: 30px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+}
+
+.tubitak-logo-bigg-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.tubitak-logo-bigg {
+  height: 52px;
+  width: auto;
+  object-fit: contain;
+}
+
+.tubitak-logo-bigg-light {
+  display: block;
+}
+
+.tubitak-logo-bigg-dark {
+  display: none;
+}
+
+[data-theme="dark"] .tubitak-logo-bigg-light {
+  display: none;
+}
+
+[data-theme="dark"] .tubitak-logo-bigg-dark {
+  display: block;
+}
+
+.tubitak-seal-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  border-radius: var(--radius-md);
+  padding: 6px;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: var(--shadow-sm);
+  flex-shrink: 0;
+}
+
+.tubitak-logo-seal {
+  height: 128px;
+  width: 128px;
+  object-fit: contain;
+  display: block;
+}
+
+.tubitak-compliance-text {
+  flex: 1;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+  margin: 0;
+  text-align: left;
+}
+
+.tubitak-compliance-text strong {
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+/* ==========================================================================
    Policy & Legal Pages (Terms of Use / Privacy / Support)
    ========================================================================== */
 
@@ -1543,6 +1621,18 @@ dialog.gallery-dialog::backdrop {
     flex-direction: column;
     gap: 16px;
     text-align: center;
+  }
+  .tubitak-compliance-bar {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+    gap: 18px;
+  }
+  .tubitak-compliance-text {
+    text-align: center;
+  }
+  .tubitak-logo-bigg-wrap {
+    justify-content: center;
   }
   .legal-container {
     padding: 24px;
